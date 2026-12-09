@@ -1,15 +1,8 @@
 **TP Aide à la décision et intelligence artificielle (YSINL5D2)
  Fil rouge : « Le monde des blocs »
 
-1. GROUPE  CC 10 :
-
 Nom       : HADDAD
 Prénom    : Chaima
-N° étudiant : 22510751
-
-Nom       : LAHDAR
-Prénom    : Assia
-N° étudiant : 22405061
 
 
 2. Arborescence des classes:
